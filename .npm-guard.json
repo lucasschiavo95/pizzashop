@@ -1,0 +1,60 @@
+{
+  "allow": {
+    "vite": [
+      "5.4.21"
+    ],
+    "playwright-core": [
+      "1.58.2"
+    ],
+    "esbuild": [
+      "0.21.5"
+    ],
+    "playwright": [
+      "1.58.2"
+    ],
+    "tailwindcss": [
+      "3.4.19"
+    ],
+    "prettier": [
+      "3.8.1"
+    ],
+    "typescript": [
+      "5.9.3"
+    ],
+    "msw": [
+      "2.12.10",
+      "2.12.13"
+    ],
+    "happy-dom": [
+      "13.10.1"
+    ],
+    "prettier-plugin-tailwindcss": [
+      "0.5.14"
+    ],
+    "vitest": [
+      "1.6.1"
+    ],
+    "rollup": [
+      "4.59.0"
+    ],
+    "tinypool": [
+      "0.8.4"
+    ],
+    "mz": [
+      "2.7.0"
+    ],
+    "why-is-node-running": [
+      "2.3.0"
+    ],
+    "fsevents": [
+      "2.3.2",
+      "2.3.3"
+    ],
+    "react-smooth": [
+      "4.0.4"
+    ],
+    "recharts-scale": [
+      "0.4.5"
+    ]
+  }
+}
